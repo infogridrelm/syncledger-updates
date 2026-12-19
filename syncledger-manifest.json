@@ -1,9 +1,12 @@
 {
-  "latestVersion": "1.3.0",
+  "latestVersion": "1.3.2",
+  "patchLevel": 2,
   "releaseDate": "2026-12-19",
-  "changelog": "• Added Clothing subcategory\n• Improved Factory Reset & Dashboard sync",
+  "changelog": "• Added Hobbies and Subscriptions subcategories\n• Synced subcategories across Setup and Maint tabs",
   "updateUrl": "https://gumroad.com",
   "subCategories": [
-    { "mainCategory": "Discretionary", "subCategory": "Clothing" }
+    "Clothing",
+    "Hobbies",
+    "Subscriptions"
   ]
 }
