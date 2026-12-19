@@ -1,0 +1,9 @@
+{
+  "latestVersion": "1.3.0",
+  "releaseDate": "2026-12-19",
+  "changelog": "• Added Clothing subcategory\n• Improved Factory Reset & Dashboard sync",
+  "updateUrl": "https://gumroad.com",
+  "subCategories": [
+    { "mainCategory": "Discretionary", "subCategory": "Clothing" }
+  ]
+}
