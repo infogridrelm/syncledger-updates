@@ -1,10 +1,22 @@
 {
-  "latestVersion": "1.3.4",
+  "latestVersion": "1.4.0",
   "libraryVersion": "26",
-  "patchLevel": 2,
-  "releaseDate": "2026-12-19",
-  "changelog": "• Added Hobbies and Subscriptions subcategories\n• Synced subcategories across Setup, Template & all monthly tabs",
+  "patchLevel": 3,
+  "releaseDate": "2026-12-20",
+  "changelog": "• Replaced Income category with Debt Payment\n• Added CC Interest and CC Fees subcategories\n• Synced categories and dropdowns across Setup, Maint, Template & all 13 monthly tabs",
   "updateUrl": "https://gumroad.com",
+  "categories": [
+    "Auto",
+    "Housing/Rent",
+    "Discretionary",
+    "Food & Living",
+    "Home Maint",
+    "Insur & Fixed",
+    "Pets",
+    "Utility",
+    "Debt Payment",
+    "Other"
+  ],
   "subCategories": [
     "Clothing",
     "Hobbies",
