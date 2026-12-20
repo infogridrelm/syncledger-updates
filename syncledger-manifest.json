@@ -1,6 +1,6 @@
 {
   "latestVersion": "1.4.0",
-  "libraryVersion": "26",
+  "libraryVersion": "29",
   "patchLevel": 3,
   "releaseDate": "2026-12-20",
   "changelog": "• Replaced Income category with Debt Payment\n• Added CC Interest and CC Fees subcategories\n• Synced categories and dropdowns across Setup, Maint, Template & all 13 monthly tabs",
